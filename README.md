@@ -1,30 +1,73 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/temple.png">
-  <img src="./assets/temple.gif" width="100%" alt="Sophat Odom · Computer vision · Phnom Penh, Cambodia. An Angkor-inspired temple drawn with 3D points.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/workbench.png">
+  <img src="./assets/workbench.gif" width="100%" alt="Sophat Odom · Computer vision. In this concept animation, a desk lamp shines beside a dark notebook. A voice request moves the light onto the open pages.">
 </picture>
 
-[Research](https://github.com/KingChocoLate/Helmet_Motorcycle_Detection) · [Projects](./PROJECTS.md) · [Email](mailto:sophatodom.88@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sophat-odom-64853b3b3/)
+<p align="center">
+  <a href="#current-focus"><img src="./assets/research.png" alt="Research" width="134"></a>
+  <a href="./PROJECTS.md"><img src="./assets/projects.png" alt="Projects" width="134"></a>
+  <a href="mailto:sophatodom.88@gmail.com"><img src="./assets/email.png" alt="Email" width="134"></a>
+  <a href="https://www.linkedin.com/in/sophat-odom-64853b3b3/"><img src="./assets/linkedin.png" alt="LinkedIn" width="134"></a>
+</p>
 
-I’m Odom, a final-year computer science student at the **Institute of Technology of Cambodia**. I work on computer vision for the streets around me, from detecting motorcycle helmets to identifying where pedestrians can walk.
+I’m **Sophat Odom**, a final-year computer science student at the **Institute of Technology of Cambodia**. My main interests are object detection and image segmentation, and I’m looking for a **computer vision research internship**.
 
-## Computer vision
+## My research path
 
-**Can a helmet detector trained in India handle Cambodian traffic?**
+<picture>
+  <source media="(max-width: 720px)" srcset="./assets/roadmap-mobile.png">
+  <img src="./assets/roadmap.png" width="100%" alt="Current work · Computer vision for helmet detection and pedestrian path segmentation. Learning now · 3D reconstruction from photos taken at different angles. Long-term goal · Use vision-language models to ground Khmer and English commands in 3D space.">
+</picture>
 
-During my internship at ITC, I tested whether a small amount of local data could help. The YOLO11s experiment uses **160 Cambodian images for fine-tuning and 40 for validation**. The evaluation script compares both checkpoints on the same split, class by class.
+## Current focus
 
-[Study code](https://github.com/KingChocoLate/Helmet_Motorcycle_Detection) · [Fine-tuning](https://github.com/KingChocoLate/Helmet_Motorcycle_Detection/blob/main/fine_tune_cambodia.py) · [Evaluation](https://github.com/KingChocoLate/Helmet_Motorcycle_Detection/blob/main/test.py)
+<picture>
+  <source media="(max-width: 720px)" srcset="./assets/focus-mobile.png">
+  <img src="./assets/focus.png" width="100%" alt="Two street illustrations. For LBE/JICA, I’m comparing YOLO with the team’s approach to pedestrian path segmentation. In parallel, I’m studying feature matching, camera pose estimation and triangulation for 3D reconstruction.">
+</picture>
 
-**Where can a pedestrian walk?**
+<details>
+<summary>A two-view experiment I want to try</summary>
 
-I’m contributing to the LBE/JICA project at ITC. My task is to test whether YOLO can separate walkable paths from roads and other surfaces, then compare it with the team’s current approach.
+I’d photograph the same street corner from two positions with a calibrated camera. Can I recover the shape of the curb from those two photos?
 
-## Other projects
+1. Match SIFT features between the images.
+2. Use RANSAC to estimate the essential matrix and reject inconsistent matches.
+3. Recover the relative camera pose and triangulate the matched points.
+4. Project the 3D points back onto both images and measure how far they land from the original features.
 
-- **[Finite Automata Workbench](https://github.com/KingChocoLate/Automata)** — Build a state machine, test a string, or convert an NFA to a DFA.
-- **[APSARALLAX](https://github.com/KingChocoLate/NASA_APSARALLAX_Demonstration)** — NASA Space Apps project. [Slides](https://github.com/KingChocoLate/NASA_APSARALLAX_Demonstration/blob/main/APSARALLAX_SLIDE.pdf) · [Video](https://github.com/KingChocoLate/NASA_APSARALLAX_Demonstration/blob/main/APSARALLAX_video.mp4)
-- **[Typing Master](https://github.com/KingChocoLate/i3_typing_master)** — A browser typing test built with HTML, CSS and JavaScript.
+I’d start with the shape of the curb. To report distances in metres, I’d also need a scale reference, such as the measured distance between the two camera positions.
 
----
+</details>
 
-The temple above is a 3D sketch inspired by Angkor. A virtual camera moves around a set of points to draw each frame. [Explore the Python code](./assets/temple.py)
+## Selected work
+
+<a href="./work/paths/README.md">
+  <picture>
+    <source media="(max-width: 720px)" srcset="./assets/paths-mobile.png">
+    <img src="./assets/paths.png" width="100%" alt="Pedestrian path segmentation · LBE/JICA · In progress. I’m testing YOLO to map sidewalks and zebra crossings.">
+  </picture>
+</a>
+
+<a href="./work/helmets/README.md">
+  <picture>
+    <source media="(max-width: 720px)" srcset="./assets/helmets-mobile.png">
+    <img src="./assets/helmets.png" width="100%" alt="Motorcycle helmet detection · ITC research internship. I adapted a detector trained in India to Cambodian traffic.">
+  </picture>
+</a>
+
+<a href="https://github.com/NearMe-Social">
+  <picture>
+    <source media="(max-width: 720px)" srcset="./assets/nearme-mobile.png">
+    <img src="./assets/nearme.png" width="100%" alt="NearMe Social · Project lead. I led a team of seven and worked on the backend for a location-based social app.">
+  </picture>
+</a>
+
+[Segmentation study](./work/paths/README.md) · [Helmet detection code](https://github.com/KingChocoLate/Helmet_Motorcycle_Detection) · [NearMe Social on GitHub](https://github.com/NearMe-Social) · [My role](./work/nearme/README.md)
+
+## Tools I use
+
+<picture>
+  <source media="(max-width: 720px)" srcset="./assets/stack-mobile.png">
+  <img src="./assets/stack.png" width="100%" alt="Computer vision · Python for data preparation, PyTorch for training loops, YOLO for detection and segmentation. Web applications · Vue 3 for interfaces, NestJS for REST APIs and PostgreSQL for application data. Development · Git for version control, Linux for local development and Docker for containers.">
+</picture>
