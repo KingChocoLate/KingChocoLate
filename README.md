@@ -10,11 +10,9 @@
   <a href="https://www.linkedin.com/in/sophat-odom-64853b3b3/"><img src="./assets/linkedin.png" alt="LinkedIn" width="134"></a>
 </p>
 
-I’m **Sophat Odom**, a final-year computer science student at the **Institute of Technology of Cambodia**.
+I’m Sophat Odom, a final-year computer science student at the Institute of Technology of Cambodia. My research interests include object detection and image segmentation, and I’m currently exploring 3D reconstruction.
 
-My current interests are object detection and image segmentation. I’m also learning 3D reconstruction to understand how machines can recover spatial information from images.
-
-I’m looking for a **computer vision research internship**.
+I’m looking for a computer vision research internship.
 
 ## My research path
 
