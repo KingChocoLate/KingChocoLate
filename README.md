@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center">
-  <a href="#current-focus"><img src="./assets/research.png" alt="Research" width="134"></a>
+  <a href="#selected-work"><img src="./assets/research.png" alt="Research" width="134"></a>
   <a href="./PROJECTS.md"><img src="./assets/projects.png" alt="Projects" width="134"></a>
   <a href="mailto:sophatodom.88@gmail.com"><img src="./assets/email.png" alt="Email" width="134"></a>
   <a href="https://www.linkedin.com/in/sophat-odom-64853b3b3/"><img src="./assets/linkedin.png" alt="LinkedIn" width="134"></a>
