@@ -21,28 +21,14 @@ I’m looking for a **computer vision research internship**.
   <img src="./assets/roadmap.png" width="100%" alt="Current work · Computer vision for helmet detection and pedestrian path segmentation. Learning now · 3D reconstruction from photos taken at different angles. Long-term goal · Use vision-language models to ground Khmer and English commands in 3D space.">
 </picture>
 
-## Current focus
+## Research
 
-<picture>
-  <source media="(max-width: 720px)" srcset="./assets/focus-mobile.png">
-  <img src="./assets/focus.png" width="100%" alt="Two street illustrations. For LBE/JICA, I’m comparing YOLO with the team’s approach to pedestrian path segmentation. In parallel, I’m studying feature matching, camera pose estimation and triangulation for 3D reconstruction.">
-</picture>
-
-<details>
-<summary>A two-view experiment I want to try</summary>
-
-I’d photograph the same street corner from two positions with a calibrated camera. Can I recover the shape of the curb from those two photos?
-
-1. Match SIFT features between the images.
-2. Use RANSAC to estimate the essential matrix and reject inconsistent matches.
-3. Recover the relative camera pose and triangulate the matched points.
-4. Project the 3D points back onto both images and measure how far they land from the original features.
-
-I’d start with the shape of the curb. To report distances in metres, I’d also need a scale reference, such as the measured distance between the two camera positions.
-
-</details>
-
-## Selected work
+<a href="[./work/helmets/README.md](https://github.com/KingChocoLate/Helmet_Motorcycle_Detection)">
+  <picture>
+    <source media="(max-width: 720px)" srcset="./assets/helmets-mobile.png">
+    <img src="./assets/helmets.png" width="100%" alt="Motorcycle helmet detection · ITC research internship. I adapted a detector trained in India to Cambodian traffic.">
+  </picture>
+</a>
 
 <a href="./work/paths/README.md">
   <picture>
@@ -51,12 +37,7 @@ I’d start with the shape of the curb. To report distances in metres, I’d als
   </picture>
 </a>
 
-<a href="./work/helmets/README.md">
-  <picture>
-    <source media="(max-width: 720px)" srcset="./assets/helmets-mobile.png">
-    <img src="./assets/helmets.png" width="100%" alt="Motorcycle helmet detection · ITC research internship. I adapted a detector trained in India to Cambodian traffic.">
-  </picture>
-</a>
+## Projects
 
 <a href="https://github.com/NearMe-Social">
   <picture>
@@ -65,7 +46,7 @@ I’d start with the shape of the curb. To report distances in metres, I’d als
   </picture>
 </a>
 
-[Segmentation study](./work/paths/README.md) · [Helmet detection code](https://github.com/KingChocoLate/Helmet_Motorcycle_Detection) · [NearMe Social on GitHub](https://github.com/NearMe-Social) · [My role](./work/nearme/README.md)
+[NearMe Social on GitHub](https://github.com/NearMe-Social)
 
 ## Tools I use
 
