@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center">
-  <a href="#selected-work"><img src="./assets/research.png" alt="Research" width="134"></a>
+  <a href="#research"><img src="./assets/research.png" alt="Research" width="134"></a>
   <a href="./PROJECTS.md"><img src="./assets/projects.png" alt="Projects" width="134"></a>
   <a href="mailto:sophatodom.88@gmail.com"><img src="./assets/email.png" alt="Email" width="134"></a>
   <a href="https://www.linkedin.com/in/sophat-odom-64853b3b3/"><img src="./assets/linkedin.png" alt="LinkedIn" width="134"></a>
@@ -23,7 +23,7 @@ I’m looking for a **computer vision research internship**.
 
 ## Research
 
-<a href="[./work/helmets/README.md](https://github.com/KingChocoLate/Helmet_Motorcycle_Detection)">
+<a href="https://github.com/KingChocoLate/Helmet_Motorcycle_Detection">
   <picture>
     <source media="(max-width: 720px)" srcset="./assets/helmets-mobile.png">
     <img src="./assets/helmets.png" width="100%" alt="Motorcycle helmet detection · ITC research internship. I adapted a detector trained in India to Cambodian traffic.">
