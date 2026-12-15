@@ -1,56 +1,30 @@
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/workbench.png">
-  <img src="./assets/workbench.gif" width="100%" alt="Sophat Odom · Computer vision. In this concept animation, a desk lamp shines beside a dark notebook. A voice request moves the light onto the open pages.">
-</picture>
+I’m **Sophat Odom**, a final-year computer science student at the Institute of Technology of Cambodia. I work on object detection and image segmentation in street scenes.
 
-<p align="center">
-  <a href="#research"><img src="./assets/research.png" alt="Research" width="134"></a>
-  <a href="./PROJECTS.md"><img src="./assets/projects.png" alt="Projects" width="134"></a>
-  <a href="mailto:sophatodom.88@gmail.com"><img src="./assets/email.png" alt="Email" width="134"></a>
-  <a href="https://www.linkedin.com/in/sophat-odom-64853b3b3/"><img src="./assets/linkedin.png" alt="LinkedIn" width="134"></a>
-</p>
+I’m learning camera geometry. One question I want to study is how to estimate an object’s 3D position and orientation from a single image when part of it is hidden.
 
-I’m **Sophat Odom**, a final-year computer science student at the **Institute of Technology of Cambodia**. My research interests include object detection and image segmentation, and I’m currently exploring 3D reconstruction.
-
-I’m looking for a **computer vision research internship**.
-
-## My research path
-
-<picture>
-  <source media="(max-width: 720px)" srcset="./assets/roadmap-mobile.png">
-  <img src="./assets/roadmap.png" width="100%" alt="Current work · Computer vision for helmet detection and pedestrian path segmentation. Learning now · 3D reconstruction from photos taken at different angles. Long-term goal · Use vision-language models to ground Khmer and English commands in 3D space.">
-</picture>
+[Portfolio](https://portfolio-gilt-five-13.vercel.app/) · [Email](mailto:sophatodom.88@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sophat-odom-64853b3b3/)
 
 ## Research
 
-<a href="https://github.com/KingChocoLate/Helmet_Motorcycle_Detection">
-  <picture>
-    <source media="(max-width: 720px)" srcset="./assets/helmets-mobile.png">
-    <img src="./assets/helmets.png" width="100%" alt="Motorcycle helmet detection · ITC research internship. I adapted a detector trained in India to Cambodian traffic.">
-  </picture>
-</a>
+**[Motorcycle helmet detection in Cambodian traffic](https://github.com/KingChocoLate/Helmet_Motorcycle_Detection)**
 
-<a href="./work/paths/README.md">
-  <picture>
-    <source media="(max-width: 720px)" srcset="./assets/paths-mobile.png">
-    <img src="./assets/paths.png" width="100%" alt="Pedestrian path segmentation · LBE/JICA · In progress. I’m testing YOLO to map sidewalks and zebra crossings.">
-  </picture>
-</a>
+During my internship at ITC, I tested a YOLO11s detector trained on Indian traffic images. After fine-tuning on 160 Cambodian images, mAP50 rose from 41.13% to 58.69% on the same 600 evaluation images.
 
-## Projects
+| Before fine-tuning | After fine-tuning |
+| --- | --- |
+| ![Baseline detections at a Cambodian intersection](https://raw.githubusercontent.com/KingChocoLate/Helmet_Motorcycle_Detection/main/docs/helmet-study/baseline.png) | ![Detections at the same intersection after fine-tuning](https://raw.githubusercontent.com/KingChocoLate/Helmet_Motorcycle_Detection/main/docs/helmet-study/tuned.png) |
+| 5 of 41 motorcycles detected | 16 of 41 motorcycles detected |
 
-<a href="https://github.com/NearMe-Social">
-  <picture>
-    <source media="(max-width: 720px)" srcset="./assets/nearme-mobile.png">
-    <img src="./assets/nearme.png" width="100%" alt="NearMe Social · Project lead. I led a team of seven and worked on the backend for a location-based social app.">
-  </picture>
-</a>
+The model found more motorcycles in this frame. Across the full evaluation set, it still missed about two in three uncovered heads.
 
-[NearMe Social on GitHub](https://github.com/NearMe-Social)
+[Experiment setup](https://github.com/KingChocoLate/Helmet_Motorcycle_Detection/blob/main/docs/helmet-study/experiments.md) · [Results by class](https://github.com/KingChocoLate/Helmet_Motorcycle_Detection/blob/main/docs/helmet-study/detection.csv)
 
-## Tools I use
+**[Pedestrian path segmentation](https://github.com/KingChocoLate/KingChocoLate/blob/main/work/paths/README.md)**
 
-<picture>
-  <source media="(max-width: 720px)" srcset="./assets/stack-mobile.png">
-  <img src="./assets/stack.png" width="100%" alt="Computer vision · Python for data preparation, PyTorch for training loops, YOLO for detection and segmentation. Web applications · Vue 3 for interfaces, NestJS for REST APIs and PostgreSQL for application data. Development · Git for version control, Linux for local development and Docker for containers.">
-</picture>
+I’m responsible for the YOLO experiments in an LBE/JICA project at ITC. I compare model sizes and input resolutions, paying particular attention to where the model labels risky ground as walkable.
+
+## Independent projects
+
+I built two leaf classifiers in PyTorch. The [tomato model](https://github.com/KingChocoLate/Deep_Learning/tree/Image_Classification) predicts one of ten classes. The [apple model](https://github.com/KingChocoLate/Deep_Learning/tree/Multilabel_Classification) can predict several diseases on the same leaf.
+
+[Other projects](https://github.com/KingChocoLate/KingChocoLate/blob/main/PROJECTS.md)
