@@ -2,11 +2,18 @@
 
 LBE/JICA research project · Institute of Technology of Cambodia · October 2026–present
 
-At a zebra crossing, does the model pick out the whole crossing or only the painted stripes?
+How often does a segmentation model classify risky surfaces as walkable, even when its overall segmentation performance improves?
 
 ## My work
 
-I run the YOLO segmentation experiments. I fine-tuned YOLO26n and YOLO26s on WalkScapes and compared them at input sizes of 640 and 1024 pixels. I used the same validation images and class mapping for all four configurations.
+I’m responsible for the YOLO semantic segmentation experiments. I fine-tuned YOLO26n and YOLO26s on the WalkScapes dataset and compared four configurations using the same validation images and class mapping.
+
+| Model | Input size |
+| --- | --- |
+| YOLO26n | 640 px |
+| YOLO26n | 1024 px |
+| YOLO26s | 640 px |
+| YOLO26s | 1024 px |  
 
 ## How I group the labels
 
@@ -20,10 +27,14 @@ This is a sketch of the label mapping. The classes describe surfaces and cannot 
 | Risky | Road, bike path, ground |
 | Non-walkable | All remaining labels |
 
-## What I check
+## Evaluation
 
-I measure intersection over union (IoU) for each class. I also count how often pixels labeled risky in the reference mask are predicted as walkable. An improvement in mean IoU can hide more errors of this kind.
+I evaluate each surface class using intersection over union (IoU), the Dice coefficient, precision and recall.
 
-For a comparison with the team's other model, I plan to use the same frames and inspect disagreements around crossings, curbs and obstacles.
+I also measure the percentage of risky pixels incorrectly classified as walkable. This helps me examine whether improvements in overall segmentation performance also reduce errors that matter to pedestrians.
+
+## Next steps
+
+I plan to evaluate the models on our team’s dataset and compare their predictions with those of the team's existing model. I will also investigate how changes to the model affect segmentation performance and inference speed on edge devices.
 
 [Back to my profile](https://github.com/KingChocoLate)
