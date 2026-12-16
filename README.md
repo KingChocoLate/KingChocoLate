@@ -15,7 +15,7 @@ During my internship at ITC, I tested a YOLO11s detector trained on Indian traff
 | ![Baseline detections at a Cambodian intersection](https://raw.githubusercontent.com/KingChocoLate/Helmet_Motorcycle_Detection/main/docs/helmet-study/baseline.png) | ![Detections at the same intersection after fine-tuning](https://raw.githubusercontent.com/KingChocoLate/Helmet_Motorcycle_Detection/main/docs/helmet-study/tuned.png) |
 | 5 of 41 motorcycles detected | 16 of 41 motorcycles detected |
 
-The model found more motorcycles in this frame. Across the full evaluation set, it still missed about two in three uncovered heads.
+For uncovered heads, precision increased from 34.76% to 49.65% after fine-tuning, while recall decreased slightly from 35.10% to 34.34%.
 
 [Experiment setup](https://github.com/KingChocoLate/Helmet_Motorcycle_Detection/blob/main/docs/helmet-study/experiments.md) · [Results by class](https://github.com/KingChocoLate/Helmet_Motorcycle_Detection/blob/main/docs/helmet-study/detection.csv)
 
