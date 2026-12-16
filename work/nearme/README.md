@@ -16,6 +16,13 @@ I led the team building NearMe Social. I coordinated work between the frontend a
 | PostgreSQL | Persistent application data |
 | Docker | Packaging services for deployment |
 
-## Where to start in the code
+## Backend implementation
 
-I’d follow one request from the Vue interface through the NestJS backend to PostgreSQL. The handoff between those layers was a key part of my work as project lead. It’s where the team had to agree on what the frontend would send and which fields it could expect back.
+The backend is organized into NestJS modules. Examples include:
+
+- [Posts](https://github.com/NearMe-Social/nms_backend/tree/main/src/modules/posts)
+- [Comments](https://github.com/NearMe-Social/nms_backend/tree/main/src/modules/comments)
+- [Conversations](https://github.com/NearMe-Social/nms_backend/tree/main/src/modules/conversations)
+- [Administration](https://github.com/NearMe-Social/nms_backend/tree/main/src/modules/admin)
+
+As team lead, I coordinated the integration between the frontend and backend and contributed to the API, database and administrative features.
