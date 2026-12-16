@@ -18,5 +18,4 @@
 ## Other work
 
 - [Finite Automata Workbench](https://github.com/KingChocoLate/Automata) — A visual editor for testing strings, converting NFAs to DFAs and minimizing DFAs.
-- [Desk lamp animation](animation/README.md) — A graphics experiment in modeling, lighting and camera motion with Python and C++.
 - [Portfolio](https://github.com/KingChocoLate/Portfolio) — My research portfolio, built with Vue and Vite.
